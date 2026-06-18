@@ -1,0 +1,11 @@
+.hm-wrap .hm-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:16px;margin-top:16px}
+.hm-card,.hm-panel{background:#fff;border:1px solid #dcdcde;border-radius:14px;padding:16px;box-shadow:0 1px 2px rgba(0,0,0,.04)}
+.hm-form-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:12px;align-items:end;margin:14px 0}
+.hm-form-grid label{display:block;font-weight:600}
+.hm-form-grid input,.hm-form-grid select{width:100%;max-width:none}
+.hm-results{margin:12px 0}
+.hm-result-item{padding:10px 12px;border:1px solid #dcdcde;border-radius:10px;margin-bottom:8px;background:#fafafa;cursor:pointer}
+.hm-table td,.hm-table th{vertical-align:middle}
+.hm-negative{background:#fff5f5}
+.hm-inline{display:flex;gap:8px;flex-wrap:wrap;align-items:center}
+.hm-pill{display:inline-flex;padding:4px 8px;background:#f0f6fc;border-radius:999px}
